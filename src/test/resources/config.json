@@ -1,0 +1,6 @@
+{
+  "hmacAlg": "SHA256",
+  "secret": "AQID",
+  "listenPort": 8080,
+  "maxMsgSizeBytes": 6
+}
