@@ -25,5 +25,11 @@ hs_err_pid*
 replay_pid*
 
 out
+/config.json
+/logs/
 *.iml
 /.idea/
+
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
